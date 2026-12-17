@@ -11,22 +11,23 @@ function isDark(){return root.dataset.theme?root.dataset.theme==='dark':matchMed
 var SK=[
  {id:'acc',icon:'i-calc',tk:'t_acc',title:'Tally with GST',items:['Company Creation & Ledger Creation','Invoice & Bill Generation','TDS & TCS','Purchase Return & Sales Return','Multiple Price Levels','Overall & Separate Discount','Bills of Material (BOM)','Cost Centre Management','Point of Sale (POS)','Actual Billed Quantity','GST Accounting','Job Costing','Automatic Bill Generation','Payroll Management']},
  {id:'ms',icon:'i-table',tk:'t_ms',title:'MS Office',items:['MS Word','MS Excel','MS PowerPoint']},
- {id:'dm',icon:'i-mega',tk:'t_dm',tt:'c_dm',learning:true,items:['WordPress Website Creation','E-commerce Website Creation','Social Media Marketing','Google Ads','Email Marketing (Brevo)','Content & Blog Writing','SEO: On-Page, Off-Page, Technical','Affiliate Marketing','Freelancing','AI Tools']},
+ {id:'dm',icon:'i-mega',tk:'t_dm',tt:'c_dm',learning:true,items:['WordPress Website Creation','E-commerce Website Creation','Social Media Marketing','Google Ads','Email Marketing (Brevo)','Content & Blog Writing','SEO: On-Page, Off-Page, Technical','Backlink Building','Affiliate Marketing','Freelancing','AI Tools']},
  {id:'design',icon:'i-pal',tk:'t_design',tt:'c_canva',items:['Video Editing','Photo Editing','Creative Template Creation','Presentations in Canva','Social Media Creatives']}
 ];
+var PROJECTS=[{title:'Farheen Khan – Portfolio',host:'usmanfarheen987.github.io',url:'https://usmanfarheen987.github.io/Farheen-Khan',d:{en:'A portfolio website with skills, services, two small tools, dark and light modes, in English and Hindi.',hi:'स्किल्स, सर्विसेज़, दो छोटे टूल्स और डार्क-लाइट मोड वाली पोर्टफोलियो वेबसाइट, अंग्रेज़ी और हिंदी में।'}}];
 var RING=['Tally','GST','MS Excel','SEO','WordPress','Google Ads','Canva','Brevo'];
-var WORDS=['Tally with GST','MS Excel','SEO','WordPress','Google Ads','Email Marketing','Canva','Content Writing','AI Tools','GST Accounting'];
+var WORDS=['Tally with GST','MS Excel','SEO','WordPress','Google Ads','Backlinks','Email Marketing','Canva','Content Writing','AI Tools','GST Accounting'];
 var BLOG={url:'https://nextsteptofuture06.blogspot.com/?m=1',posts:[{title:'How to start a career in Web Development in 2026?',url:'https://nextsteptofuture06.blogspot.com/2026/11/how-to-start-career-in-web-development.html',date:'2026-11-07'}]};
 var P={n:'OTE4MzgzOTEwODEy',u:'aXRzYXNtYTQ2Mjg=',d:'Z21haWwuY29t'};
 
 /* ---------- translations ---------- */
 var T={
 en:{
- n_about:"About",n_skills:"Skills",n_blog:"Blog",n_contact:"Contact",n_ai:"Ask AI",
+ n_about:"About",n_skills:"Skills",n_blog:"Blog",n_contact:"Contact",n_ai:"Ask AI",n_projects:"Projects",cta_contact:"Contact me",open:"Open to opportunities",proj_h:"My projects",proj_sub:"Websites I have built.",proj_visit:"Visit website",proj_tag:"Portfolio website",c_ig:"Follow on Instagram",n_home:"Home",sm_pages:"Pages",sm_ext:"Elsewhere",
  eyebrow:"Accounting · MS Office · Digital Marketing",
  hello:["Hello, I'm ","Asma Parveen",""],role_pre:"I work in",
  roles:["Accounting","MS Office","Digital Marketing","Creative Design"],
- hero_sub:"A graduate with Tally and GST, MS Office and digital marketing skills, ready to learn, grow and contribute.",
+ hero_sub:"A Bachelor of Arts graduate with Tally and GST, MS Office and digital marketing skills, ready to learn, grow and contribute.",
  cta_skills:"Explore my skills",cta_blog:"Read my blog",
  about_h:"About me",about_sub:"Who I am, what I know and where I studied.",
  about_q:["Detail-oriented, ","curious"," and always ","learning","."],
@@ -45,25 +46,26 @@ en:{
  contact_h:"Let's connect",contact_sub:"Pick the way that suits you best.",
  c_wa:"Chat on WhatsApp",c_em:"Send me an email",c_li:"Connect on LinkedIn",toast_em:"Email address copied",
  ai_h:"Ask my AI helper",ai_sub:"A small helper that answers questions about me.",ai_ph:"Type your question…",
- chips:{skills:"Skills",education:"Education",contact:"Contact",blog:"Blog",languages:"Languages"},
+ chips:{skills:"Skills",projects:"Projects",education:"Education",contact:"Contact",blog:"Blog",languages:"Languages"},
  r:{hello:"Hi! I'm Asma's helper. Ask about her skills, education, languages, blog or how to contact her.",
  about:"Asma is a motivated BA graduate from IGNOU (First Division) with skills in Tally with GST, MS Office and digital marketing.",
- skills:"Skills: MS Office (Word, Excel, PowerPoint), Tally with GST, Digital Marketing (WordPress, e-commerce website creation, SEO, social media, Google Ads, email marketing) and Canva design.",
+ skills:"Skills: MS Office (Word, Excel, PowerPoint), Tally with GST, Digital Marketing (WordPress, e-commerce website creation, SEO, backlinks, social media, Google Ads, email marketing) and Canva design.",
  tally:"In Tally with GST she has learned company and ledger creation, invoices, TDS/TCS, purchase and sales returns, BOM, POS, job costing and payroll.",
- digital:"She is learning Digital Marketing at IICS: WordPress, e-commerce website creation, SEO, social media marketing, Google Ads, email marketing with Brevo, content writing and AI tools.",
+ digital:"She is learning Digital Marketing at IICS: WordPress, e-commerce website creation, SEO, backlinks, social media marketing, Google Ads, email marketing with Brevo, content writing and AI tools.",
  design:"With Canva she does photo and video editing, creative templates, presentations and social media creatives.",
  education:"BA (First Division) from IGNOU, 2022–2025. Class 12 CBSE, 2021–2022. Class 10 CBSE, 2019–2020.",
- contact:"You can reach Asma with the WhatsApp, Email and LinkedIn buttons in the Contact section.",
+ contact:"You can reach Asma with the WhatsApp, Email, LinkedIn and Instagram buttons in the Contact section.",
+ projects:"Asma has built portfolio websites. See them in the Projects section.",
  blog:"Her blog is Next Step to Future. Open the Blog section to read her latest posts.",
  languages:"Asma speaks English, Hindi and Urdu.",
  strengths:"Strengths: computer knowledge, accounting basics, data entry, Excel, creative thinking, quick learning, time management and attention to detail.",
  fallback:"I can answer about skills, education, languages, blog and contact. Try one of the buttons below."}},
 hi:{
- n_about:"परिचय",n_skills:"कौशल",n_blog:"ब्लॉग",n_contact:"संपर्क",n_ai:"AI से पूछें",
+ n_about:"परिचय",n_skills:"कौशल",n_blog:"ब्लॉग",n_contact:"संपर्क",n_ai:"AI से पूछें",n_projects:"प्रोजेक्ट",cta_contact:"संपर्क करें",open:"नए अवसरों के लिए उपलब्ध",proj_h:"मेरे प्रोजेक्ट",proj_sub:"मेरी बनाई हुई वेबसाइट।",proj_visit:"वेबसाइट देखें",proj_tag:"पोर्टफोलियो वेबसाइट",c_ig:"Instagram पर फ़ॉलो करें",n_home:"होम",sm_pages:"पेज",sm_ext:"और कहाँ",
  eyebrow:"अकाउंटिंग · MS Office · डिजिटल मार्केटिंग",
  hello:["नमस्ते, मैं ","अस्मा परवीन"," हूँ"],role_pre:"मेरा क्षेत्र:",
  roles:["अकाउंटिंग","एमएस ऑफिस","डिजिटल मार्केटिंग","क्रिएटिव डिज़ाइन"],
- hero_sub:"Tally और GST, MS Office तथा डिजिटल मार्केटिंग के कौशल वाली ग्रेजुएट, सीखने, आगे बढ़ने और योगदान देने के लिए तैयार।",
+ hero_sub:"बैचलर ऑफ आर्ट्स की ग्रेजुएट, Tally और GST, MS Office तथा डिजिटल मार्केटिंग के कौशल के साथ, सीखने, आगे बढ़ने और योगदान देने के लिए तैयार।",
  cta_skills:"मेरे कौशल देखें",cta_blog:"मेरा ब्लॉग पढ़ें",
  about_h:"मेरे बारे में",about_sub:"मैं कौन हूँ, क्या जानती हूँ और कहाँ पढ़ी हूँ।",
  about_q:["बारीकी से काम करने वाली, ","जिज्ञासु"," और हमेशा ","सीखती हुई","।"],
@@ -82,15 +84,16 @@ hi:{
  contact_h:"आइए जुड़ें",contact_sub:"जो तरीका आपको ठीक लगे, वही चुनें।",
  c_wa:"WhatsApp पर चैट करें",c_em:"मुझे ईमेल भेजें",c_li:"LinkedIn पर जुड़ें",toast_em:"ईमेल पता कॉपी हो गया",
  ai_h:"मेरे AI हेल्पर से पूछें",ai_sub:"एक छोटा हेल्पर जो मेरे बारे में सवालों के जवाब देता है।",ai_ph:"अपना सवाल लिखें…",
- chips:{skills:"कौशल",education:"शिक्षा",contact:"संपर्क",blog:"ब्लॉग",languages:"भाषाएँ"},
+ chips:{skills:"कौशल",projects:"प्रोजेक्ट",education:"शिक्षा",contact:"संपर्क",blog:"ब्लॉग",languages:"भाषाएँ"},
  r:{hello:"नमस्ते! मैं अस्मा का हेल्पर हूँ। उनके कौशल, शिक्षा, भाषाओं, ब्लॉग या संपर्क के बारे में पूछिए।",
  about:"अस्मा IGNOU से बीए (प्रथम श्रेणी) की मेहनती ग्रेजुएट हैं, जिन्हें Tally with GST, MS Office और डिजिटल मार्केटिंग आती है।",
- skills:"कौशल: MS Office (Word, Excel, PowerPoint), Tally with GST, डिजिटल मार्केटिंग (WordPress, ई-कॉमर्स वेबसाइट निर्माण, SEO, सोशल मीडिया, Google Ads, ईमेल मार्केटिंग) और Canva डिज़ाइन।",
+ skills:"कौशल: MS Office (Word, Excel, PowerPoint), Tally with GST, डिजिटल मार्केटिंग (WordPress, ई-कॉमर्स वेबसाइट निर्माण, SEO, बैकलिंक्स, सोशल मीडिया, Google Ads, ईमेल मार्केटिंग) और Canva डिज़ाइन।",
  tally:"Tally with GST में उन्होंने कंपनी और लेजर बनाना, इनवॉइस, TDS/TCS, परचेज़ और सेल्स रिटर्न, BOM, POS, जॉब कॉस्टिंग और पेरोल सीखा है।",
- digital:"वे अभी IICS में डिजिटल मार्केटिंग सीख रही हैं: WordPress, ई-कॉमर्स वेबसाइट निर्माण, SEO, सोशल मीडिया मार्केटिंग, Google Ads, Brevo से ईमेल मार्केटिंग, कंटेंट राइटिंग और AI टूल्स।",
+ digital:"वे अभी IICS में डिजिटल मार्केटिंग सीख रही हैं: WordPress, ई-कॉमर्स वेबसाइट निर्माण, SEO, बैकलिंक्स, सोशल मीडिया मार्केटिंग, Google Ads, Brevo से ईमेल मार्केटिंग, कंटेंट राइटिंग और AI टूल्स।",
  design:"Canva से वे फोटो-वीडियो एडिटिंग, क्रिएटिव टेम्पलेट, प्रेज़ेंटेशन और सोशल मीडिया क्रिएटिव बनाती हैं।",
  education:"बीए (प्रथम श्रेणी), IGNOU, 2022–2025। कक्षा 12 CBSE, 2021–2022। कक्षा 10 CBSE, 2019–2020।",
- contact:"अस्मा से संपर्क के लिए संपर्क सेक्शन में WhatsApp, Email और LinkedIn बटन इस्तेमाल करें।",
+ contact:"अस्मा से संपर्क के लिए संपर्क सेक्शन में WhatsApp, Email, LinkedIn और Instagram बटन इस्तेमाल करें।",
+ projects:"अस्मा ने पोर्टफोलियो वेबसाइट बनाई हैं। उन्हें प्रोजेक्ट सेक्शन में देखें।",
  blog:"उनका ब्लॉग है Next Step to Future। ताज़ा पोस्ट पढ़ने के लिए ब्लॉग सेक्शन खोलें।",
  languages:"अस्मा अंग्रेज़ी, हिंदी और उर्दू बोलती हैं।",
  strengths:"ताकत: कंप्यूटर ज्ञान, अकाउंटिंग की बुनियाद, डेटा एंट्री, Excel, रचनात्मक सोच, जल्दी सीखना, समय प्रबंधन और बारीकी पर ध्यान।",
@@ -122,7 +125,6 @@ function typeHero(){
   l1.className='l1';l2.className='l2';h.appendChild(l1);h.appendChild(l2);
   addWords(l1,d[0],false);addWords(l2,d[1],true);
   if(d[2].trim()){var post=document.createElement('span');post.className='post';l2.appendChild(post);addWords(post,d[2],false)}
-  $$('.swoosh path').forEach(function(p){p.style.animationName='none';void p.getBoundingClientRect();p.style.animationName=''});
 }
 var roleTok=0,roleI=0,roleTimer=null,CH='ABCDEFGHIJKLMNOPRSTUVWXYZ';
 function setRole(){
@@ -201,6 +203,19 @@ $('#tabs').addEventListener('keydown',function(e){
   e.preventDefault();var i=SK.map(function(s){return s.id}).indexOf(curTab);
   i=(i+(k==='ArrowDown'||k==='ArrowRight'?1:-1)+SK.length)%SK.length;selectTab(SK[i].id);$$('#tabs .tab')[i].focus();
 });
+function renderProjects(){
+  var box=$('#projects-list');box.innerHTML='';
+  PROJECTS.forEach(function(p){
+    var c=document.createElement('article');c.className='card proj';
+    c.innerHTML='<div class="win"><i></i><i></i><i></i><span></span></div><div class="pb"><small></small><h3></h3><p></p><a class="btn" target="_blank" rel="noopener noreferrer"><svg class="ic"><use href="#i-globe"/></svg><span></span></a></div>';
+    c.querySelector('.win span').textContent=p.host;
+    c.querySelector('small').textContent=tr('proj_tag');
+    c.querySelector('h3').textContent=p.title;
+    c.querySelector('p').textContent=p.d[lang]||p.d.en;
+    var a=c.querySelector('a');a.href=p.url;a.querySelector('span').textContent=tr('proj_visit');
+    box.appendChild(c);
+  });
+}
 var LOCALE={en:'en-IN',hi:'hi-IN'};
 function renderPosts(){
   var box=$('#posts');box.innerHTML='';
@@ -235,7 +250,7 @@ function applyLang(l){
   var st=$('#strengths');st.innerHTML='';
   tr('strengths').forEach(function(s){var li=document.createElement('li');li.textContent=s;st.appendChild(li)});
   $$('[data-lang]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.lang===l))});
-  renderQ();renderKpis();renderTabs();renderPanel();renderPosts();buildChips();resetChat();typeHero();startRoles();
+  renderQ();renderKpis();renderTabs();renderPanel();renderPosts();renderProjects();buildChips();resetChat();typeHero();startRoles();
   store.set('asma-lang',l);
 }
 $$('[data-lang]').forEach(function(b){b.addEventListener('click',function(){applyLang(b.dataset.lang)})});
@@ -265,8 +280,9 @@ var INTENTS=[
  ['tally',['tally','gst','tds','payroll','टैली','जीएसटी']],
  ['design',['canva','design','डिज़ाइन','डिजाइन','video','photo']],
  ['digital',['e-commerce','ecommerce','ई-कॉमर्स','digital','seo','wordpress','google ads','marketing','मार्केटिंग','brevo']],
+ ['projects',['project','projects','प्रोजेक्ट','website','वेबसाइट','portfolio','built','bnayi','banayi']],
  ['blog',['blog','ब्लॉग','next step','post']],
- ['contact',['contact','email','mail','phone','call','whatsapp','linkedin','address','number','संपर्क','ईमेल','पता']],
+ ['contact',['contact','email','mail','phone','call','whatsapp','linkedin','instagram','address','number','संपर्क','ईमेल','पता']],
  ['education',['educat','study','degree','ignou','cbse','padhai','qualification','school','college','पढ़ाई','शिक्षा']],
  ['languages',['language','languages','bhasha','speak','bolti','urdu','hindi','भाषा']],
  ['strengths',['strength','khoobi','ताकत','खूबी']],
@@ -356,11 +372,12 @@ document.addEventListener('pointermove',function(e){
 
 /* ---------- scroll: progress, section spy, reveals ---------- */
 (function(){
-  var bar=$('#progBar');
-  function prog(){var h=document.documentElement.scrollHeight-innerHeight;bar.style.width=(h>0?Math.min(100,scrollY/h*100):0).toFixed(1)+'%'}
+  var bar=$('#progBar'),tt=$('#toTop');
+  tt.addEventListener('click',function(){scrollTo({top:0,behavior:reduce?'auto':'smooth'})});
+  function prog(){var h=document.documentElement.scrollHeight-innerHeight;bar.style.width=(h>0?Math.min(100,scrollY/h*100):0).toFixed(1)+'%';tt.classList.toggle('show',scrollY>700)}
   addEventListener('scroll',prog,{passive:true});addEventListener('resize',prog);prog();
   if(!('IntersectionObserver' in window))return;
-  var links=$$('.nav a');
+  var links=$$('.nav a, .dots a');
   var spy=new IntersectionObserver(function(es){es.forEach(function(e){
     if(e.isIntersecting)links.forEach(function(a){a.setAttribute('aria-current',String(a.getAttribute('href')==='#'+e.target.id))})
   })},{rootMargin:'-35% 0px -60% 0px'});
